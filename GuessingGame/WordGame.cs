@@ -28,10 +28,10 @@ namespace GuessingGame
         {
             Random random = new Random();
             correctWord = wordList[random.Next(wordList.Count)];
-            shuffledWord = ShuffleWord(correctWord);
+            shuffledWord = ShuffleWord(correctWord); // Added a shuffled word as a hint
 
             Console.WriteLine("Gissa ordet!");
-            Console.WriteLine($"Här är de blandade bokstäverna: {shuffledWord}");
+            Console.WriteLine($"Här är de blandade bokstäverna: {shuffledWord}"); //Display the hinted shuffled word
 
             int attemptsLeft = maxAttempts;
 
